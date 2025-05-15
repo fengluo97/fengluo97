@@ -2,7 +2,9 @@
 
 Welcome to my page!
 
-😄 I'm fengluo, currently focusing on back-end, working as a Java development engineer with two years of experience. Currently working at Alibaba.
+😄 I'm fengluo, currently focusing on back-end, working as a Java development engineer with two years of experience. 
+
+💼 Currently working at Alibaba.
 
 👯 I love open source, but I'm a beginner. Let's make progress together.
 
@@ -19,6 +21,6 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
 
 ![Dusai's GitHub stats](https://github-readme-stats.vercel.app/api?username=fengluo97&show_icons=true&theme=radical)
+-->
